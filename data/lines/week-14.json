@@ -1,0 +1,144 @@
+{
+  "season": 2026,
+  "week": 14,
+  "source": "DraftKings via ESPN",
+  "fetchedAt": "2026-12-09T02:14:37+00:00",
+  "warnings": [],
+  "games": [
+    {
+      "espnId": "401873109",
+      "home": "NE",
+      "away": "MIN",
+      "kickoff": "2026-12-11T01:15Z",
+      "spread": 4.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873119",
+      "home": "CIN",
+      "away": "KC",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": 2.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873110",
+      "home": "CLE",
+      "away": "ATL",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": -3.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873117",
+      "home": "DET",
+      "away": "TEN",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": -7.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873111",
+      "home": "MIA",
+      "away": "CHI",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": 16.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873112",
+      "home": "NYJ",
+      "away": "DEN",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": 3.0,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873114",
+      "home": "PHI",
+      "away": "IND",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": -2.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873113",
+      "home": "WSH",
+      "away": "HOU",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": 2.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873115",
+      "home": "CAR",
+      "away": "NO",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": -5.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873116",
+      "home": "BAL",
+      "away": "TB",
+      "kickoff": "2026-12-13T18:00Z",
+      "spread": -2.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873118",
+      "home": "LV",
+      "away": "LAC",
+      "kickoff": "2026-12-13T21:05Z",
+      "spread": -3.0,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873120",
+      "home": "SF",
+      "away": "LAR",
+      "kickoff": "2026-12-13T21:25Z",
+      "spread": -5.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873121",
+      "home": "SEA",
+      "away": "NYG",
+      "kickoff": "2026-12-13T21:25Z",
+      "spread": -7.0,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873122",
+      "home": "GB",
+      "away": "BUF",
+      "kickoff": "2026-12-14T01:20Z",
+      "spread": 2.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    },
+    {
+      "espnId": "401873123",
+      "home": "JAX",
+      "away": "PIT",
+      "kickoff": "2026-12-15T01:15Z",
+      "spread": -6.5,
+      "status": "book",
+      "note": "DraftKings line via ESPN"
+    }
+  ]
+}
